@@ -4,7 +4,7 @@
 	"description": "Test Plugin For check Editor In react.",
 	"author": "Iqbal Hossain",
 	"license": "GPL-3.0-or-later",
-	"main": "build/index.js",
+	"main": "build/dashboard.js",
 	"engines": {
 		"node": ">=20.10.0",
 		"npm": ">=10.2.3"

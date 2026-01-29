@@ -1,0 +1,22 @@
+{
+	"name": "test-plugin-02",
+	"version": "1.0.0",
+	"description": "Test Plugin For check Editor In react.",
+	"author": "Iqbal Hossain",
+	"license": "GPL-3.0-or-later",
+	"main": "build/index.js",
+	"engines": {
+		"node": ">=20.10.0",
+		"npm": ">=10.2.3"
+	},
+	"scripts": {
+		"build": "wp-scripts build",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"start": "wp-scripts start"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.4.0"
+	}
+}
